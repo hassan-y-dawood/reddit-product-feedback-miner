@@ -1,0 +1,29 @@
+[project]
+name = "reddit-feedback-miner"
+version = "0.1.0"
+description = "Mine and rank recurring product feedback themes from any subreddit using an LLM-based classification pipeline."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "requests>=2.31,<3",
+    "python-dotenv>=1.0,<2",
+    "typer>=0.12,<1",
+    "rich>=13.7,<14",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0,<9",
+    "pytest-mock>=3.14,<4",
+]
+
+[project.scripts]
+reddit-feedback = "reddit_feedback.cli:app"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

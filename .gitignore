@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+.env
+.env.local
+
+# run output / cached pulls (raw data can be large; keep repo clean)
+runs/
+*.sqlite3
+
+.DS_Store
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+.worktrees/
